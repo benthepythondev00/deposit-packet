@@ -1,0 +1,25 @@
+# Deposit Packet
+
+> Browser-local tenant security-deposit dispute packet builder. Parses a landlord itemized deduction statement, move-in and move-out photos, repair receipts and rent payment records on the user's device, flags missing proof and late itemization, and exports a chronological exhibit-indexed PDF packet with a SHA-256 source manifest. One-time $39 Evidence Packet Pass. It is a self-help formatting tool, not legal advice.
+
+## Live links
+- Site: https://depositpacket.heldandtold.com/
+- Free move-out evidence checklist CSV: https://depositpacket.heldandtold.com/data/move-out-evidence-checklist.csv
+- State deposit law reference JSON: https://depositpacket.heldandtold.com/data/state-rules.json
+- Sample itemized deduction CSV: https://depositpacket.heldandtold.com/data/sample-deduction-statement.csv
+- Sample payment CSV: https://depositpacket.heldandtold.com/data/sample-rent-payments.csv
+- Privacy: https://depositpacket.heldandtold.com/privacy.html
+- Terms and disclaimer: https://depositpacket.heldandtold.com/terms.html
+
+## What it does
+- Loads a fictional demo with 3 deduction lines totaling $1,375, 5 photos across 3 rooms, 1 cleaning invoice and 2 payment records.
+- Lets the visitor paste or drop an itemized statement, CSV, text file or text-layer PDF; all parsing runs in the browser.
+- Builds a line-by-line deduction challenge table with category, accept/dispute decision, disputed total and missing-proof flags.
+- Compares the statement date with the compiled return deadline for 50 states and Washington D.C., citing the statute and checked date 2026-12-22.
+- Exports a free watermarked PDF preview and, with the $39 one-time pass, a full exhibit PDF with EX-001 numbering and SHA-256 manifest.
+
+## Limits and disclaimers
+- Not a law firm, not legal advice, no attorney-client relationship and no promised outcome.
+- State rules in `data/state-rules.json` are a compiled reference checked on 2026-12-22; verify the current statute and local court rules before filing.
+- Files never leave the browser. Only anonymous event counters and an optional checklist email reach a server.
+- The $39 pass is a one-time charge through Stripe Checkout with a 60-day money-back guarantee. Support: downloads@listingrail.com.

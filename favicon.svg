@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Deposit Packet">
+  <rect width="64" height="64" rx="10" fill="#131a22"/>
+  <path d="M17 12h22l10 10v30H17z" fill="#f3f5f7" stroke="#ff5f2e" stroke-width="3"/>
+  <path d="M39 12v11h10" fill="none" stroke="#ff5f2e" stroke-width="3"/>
+  <text x="32" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="18" fill="#131a22">DP</text>
+</svg>

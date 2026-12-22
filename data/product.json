@@ -1,0 +1,29 @@
+{
+  "name": "Deposit Packet",
+  "slug": "deposit-packet",
+  "operator": "HeldAndTold",
+  "domain": "depositpacket.heldandtold.com",
+  "canonical_url": "https://depositpacket.heldandtold.com/",
+  "repo": "benthepythondev00/deposit-packet",
+  "title": "Deposit Packet: Tenant Security-Deposit Evidence Packet Builder",
+  "description": "Turn a landlord's itemized deposit deduction sheet, move-in and move-out photos, repair receipts and rent payments into a chronological exhibit-indexed court packet inside your browser. Zero upload. $39 one-time pass.",
+  "price_usd": 39,
+  "price_model": "one-time",
+  "guarantee_days": 60,
+  "checkout_url": "https://buy.stripe.com/aFa8wRbpO9gdfd4eiQ9AA1n",
+  "pass_code_sha256": "ccf98a8a03ddaa6400714c78f0fbc4f46872fecec70e7c9d462b2326a382917c",
+  "checked_on": "2026-12-22",
+  "tracking": {
+    "gtm_id": "GTM-PQG7BMFT",
+    "storage_key": "dp_first_touch",
+    "utm_source": "deposit-packet",
+    "utm_medium": "organic",
+    "utm_campaign": "deposit-packet-validation"
+  },
+  "capture": {
+    "widget_url": "https://income.146-59-68-85.nip.io/api/public/capture/widget.js",
+    "endpoint": "https://income.146-59-68-85.nip.io/api/public/capture",
+    "business": "deposit-packet",
+    "magnet": "deposit-packet-free-move-out-checklist"
+  }
+}

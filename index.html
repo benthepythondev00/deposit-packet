@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tenant Deposit Dispute Packet Builder | Deposit Packet</title>
+  <meta name="description" content="Turn a landlord's itemized deposit deductions, move-in and move-out photos, receipts and rent payments into a court exhibit packet in your browser. $39 once.">
+  <link rel="canonical" href="https://depositpacket.heldandtold.com/">
+  <meta name="theme-color" content="#131a22">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deposit Packet">
+  <meta property="og:url" content="https://depositpacket.heldandtold.com/">
+  <meta property="og:title" content="Tenant Deposit Dispute Packet Builder | Deposit Packet">
+  <meta property="og:description" content="Reconcile a landlord's itemized deposit deductions with your photos, receipts and rent payments into a chronological exhibit packet. 100% browser-local. $39 one-time pass.">
+  <meta property="og:image" content="https://depositpacket.heldandtold.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tenant Deposit Dispute Packet Builder | Deposit Packet">
+  <meta name="twitter:description" content="Build an exhibit-indexed security deposit dispute packet from your own files without uploading them. $39 one-time pass.">
+  <meta name="twitter:image" content="https://depositpacket.heldandtold.com/og.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://depositpacket.heldandtold.com/#org",
+        "name": "HeldAndTold",
+        "url": "https://depositpacket.heldandtold.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://depositpacket.heldandtold.com/favicon.svg"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://depositpacket.heldandtold.com/#webpage",
+        "url": "https://depositpacket.heldandtold.com/",
+        "name": "Tenant Deposit Dispute Packet Builder | Deposit Packet",
+        "description": "Browser-local tool that assembles a landlord itemized deposit deduction statement, move-in and move-out photos, repair receipts and rent payment records into a chronological exhibit-indexed court packet.",
+        "isPartOf": { "@id": "https://depositpacket.heldandtold.com/#org" },
+        "datePublished": "2026-12-22",
+        "dateModified": "2026-12-22",
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://depositpacket.heldandtold.com/#app",
+        "name": "Deposit Packet",
+        "url": "https://depositpacket.heldandtold.com/",
+        "applicationCategory": "LegalApplication",
+        "operatingSystem": "Any modern web browser (100% client-side)",
+        "browserRequirements": "Requires JavaScript enabled for local file parsing and PDF export",
+        "description": "Self-help browser-local tool that reconciles a landlord itemized security deposit deduction statement with existing photos, repair receipts and rent payment records, flags missing proof and late itemization, and exports an exhibit-indexed PDF packet with a SHA-256 source manifest.",
+        "featureList": [
+          "Line-by-line deduction challenge table with disputed total",
+          "State deadline, deposit cap, penalty and interest reference for 50 states and Washington D.C.",
+          "Browser-local parsing of PDF, CSV, text and image files with zero server uploads",
+          "Chronological exhibit packet with EX-001 style numbering and SHA-256 source manifest",
+          "Free watermarked sample preview and $39 one-time Evidence Packet Pass"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "name": "Evidence Packet Pass",
+          "price": "39",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://depositpacket.heldandtold.com/#pricing"
+        },
+        "publisher": { "@id": "https://depositpacket.heldandtold.com/#org" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Deposit Packet",
+            "item": "https://depositpacket.heldandtold.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Evidence packet builder",
+            "item": "https://depositpacket.heldandtold.com/#builder"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I dispute security deposit deductions?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Ask for the itemized statement and the receipt or invoice for every line, compare each charge against your move-in and move-out photos and payment records, and dispute specific lines in writing. Deposit Packet organizes those files into a chronological exhibit-indexed PDF packet with a missing-proof list and a line-by-line disputed total." }
+          },
+          {
+            "@type": "Question",
+            "name": "Are my photos and bank records uploaded to a server?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Every file is parsed inside your browser with the Web File API and Web Crypto. No lease, photo, receipt or payment record is sent to us. Only anonymous event counters and an optional email address for the free checklist reach a server." }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does a landlord have to return a security deposit?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Return deadlines vary by state. The compiled reference in this tool ranges from 10 to 75 days depending on the state and whether deductions are claimed, with 21, 30 and 45 days the most common windows. Choose your state in the builder to see the deadline and statute we cite, then verify the current law before filing." }
+          },
+          {
+            "@type": "Question",
+            "name": "What can I demand from a landlord for deposit deductions?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Many states require an itemized statement and, for repairs or cleaning, invoices or receipts; some require photos or proof of the unit's condition. Deposit Packet flags deductions with no linked invoice, missing move-in photos and a statement sent after the state deadline, but it cannot decide whether a charge is legal in your case." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Deposit Packet legal advice or a law firm?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Deposit Packet is a self-help document formatting and evidence organization tool. It does not provide legal advice, does not create an attorney-client relationship and does not promise any outcome. For complex cases or fast-approaching deadlines, contact a tenant rights attorney or legal aid." }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the $39 Evidence Packet Pass include?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The one-time $39 pass unlocks the full exhibit-indexed PDF packet, the SHA-256 source-file manifest and unlimited local packets for your own dispute on this browser. There is no subscription and the pass carries a 60-day money-back guarantee. A free watermarked preview is available before you pay." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PQG7BMFT');
+  </script>
+</head>
+<body data-utm-source="deposit-packet" data-utm-medium="organic" data-utm-campaign="deposit-packet-validation">
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQG7BMFT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <a class="skip-link" href="#builder">Skip to the packet builder</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-mark" src="./favicon.svg" alt="" width="30" height="30" aria-hidden="true">
+        <span>Deposit Packet</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#builder">Builder</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#comparison">Compare</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-small btn-primary" href="#builder">Start with the sample</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Browser-local evidence organizer for tenants</p>
+          <h1 id="hero-title">Build a security deposit dispute evidence packet in your browser</h1>
+          <p class="hero-answer">Deposit Packet turns a landlord's itemized deduction sheet, your move-in and move-out photos, repair receipts and rent payment records into one chronological, exhibit-indexed PDF packet. Your files stay on your computer. The full packet export is a $39 one-time pass.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#builder">Use the free builder</a>
+            <a class="btn btn-outline" href="#pricing">See the $39 pass</a>
+          </div>
+          <dl class="hero-facts">
+            <div><dt>Uploads</dt><dd>0 bytes</dd></div>
+            <div><dt>Free preview</dt><dd>Watermarked PDF</dd></div>
+            <div><dt>Full packet</dt><dd>$39 once</dd></div>
+            <div><dt>Guarantee</dt><dd>60 days</dd></div>
+          </dl>
+        </div>
+        <figure class="hero-board" aria-label="Example packet summary">
+          <div class="board-head"><span>Sample packet</span><span class="mono">EX-001 to EX-009</span></div>
+          <div class="board-row"><span>Deposit claimed</span><strong class="num">$1,200.00</strong></div>
+          <div class="board-row"><span>Deductions listed</span><strong class="num">$1,375.00</strong></div>
+          <div class="board-row board-dispute"><span>Lines marked to dispute</span><strong class="num">$1,075.00</strong></div>
+          <div class="board-row"><span>Statement timing</span><strong>4 days late</strong></div>
+          <div class="board-flags">
+            <span>Missing receipt</span>
+            <span>Missing move-in photo</span>
+            <span>Late itemized statement</span>
+          </div>
+          <figcaption>The sample loads with the builder. Replace it with your own files whenever you are ready.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="builder" class="section builder-section" aria-labelledby="builder-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Free builder</p>
+            <h2 id="builder-title">Start with the sample, then drop your own files</h2>
+            <p>Edit any line in the challenge table. Add your state, move-out date, photos, receipts and payment records. Everything recalculates locally.</p>
+          </div>
+          <button type="button" class="btn btn-quiet" id="btn-load-sample">Reset to sample</button>
+        </div>
+
+        <noscript><p class="notice">Enable JavaScript to run the local builder. The sample packet details appear below, and the $39 pass details remain readable without scripts.</p></noscript>
+
+        <div class="workspace">
+          <div class="inputs-column">
+            <section class="panel" aria-labelledby="case-heading">
+              <h3 id="case-heading"><span class="step">1</span> Case details</h3>
+              <div class="field-grid">
+                <label>State
+                  <select id="state-select" aria-describedby="state-hint">
+                    <option value="CA">California</option>
+                  </select>
+                </label>
+                <label>Move-out date
+                  <input id="move-out-date" type="date" value="2026-11-15">
+                </label>
+                <label>Statement date
+                  <input id="statement-date" type="date" value="2026-12-10">
+                </label>
+                <label>Tenancy start
+                  <input id="tenancy-start" type="date" value="2024-05-15">
+                </label>
+                <label>Deposit amount (USD)
+                  <input id="deposit-amount" type="number" min="0" step="0.01" value="1200.00">
+                </label>
+              </div>
+              <p class="hint" id="state-hint">Deadline, deposit cap, penalty and interest come from the compiled state table below. Verify the current statute before filing.</p>
+              <div id="state-card" class="state-card" aria-live="polite"></div>
+            </section>
+
+            <section class="panel" aria-labelledby="statement-heading">
+              <h3 id="statement-heading"><span class="step">2</span> Landlord itemized statement</h3>
+              <p class="hint">Paste the list, type one line per row, or drop a CSV, text or text-layer PDF. Each line needs a description and an amount.</p>
+              <label class="file-drop" for="statement-file">
+                <span class="file-drop-title">Drop or choose the itemized statement</span>
+                <span class="file-drop-sub">PDF, CSV, TSV or TXT. Parsed in your browser. Nothing is uploaded.</span>
+                <input id="statement-file" type="file" accept=".pdf,.csv,.tsv,.txt,application/pdf,text/csv,text/plain">
+              </label>
+              <p class="file-status" id="statement-file-status">Sample statement loaded.</p>
+              <label class="sr-only" for="statement-text">Itemized deduction lines</label>
+              <textarea id="statement-text" rows="5" spellcheck="false">Bedroom carpet replacement	650.00
+Kitchen and living area cleaning fee	300.00
+Living room repaint after scuffs	425.00</textarea>
+              <p class="hint"><button type="button" class="text-btn" id="btn-edit-statement">Apply edited statement lines</button> after changing the rows above.</p>
+            </section>
+
+            <section class="panel" aria-labelledby="evidence-heading">
+              <h3 id="evidence-heading"><span class="step">3</span> Photos, receipts and payment records</h3>
+              <div class="drop-grid">
+                <label class="file-drop" for="photo-files">
+                  <span class="file-drop-title">Move-in and move-out photos</span>
+                  <span class="file-drop-sub">JPG, PNG, WebP or HEIC. EXIF date is read when present; edit room and date below.</span>
+                  <input id="photo-files" type="file" accept="image/*,.heic,.heif" multiple>
+                </label>
+                <label class="file-drop" for="receipt-files">
+                  <span class="file-drop-title">Invoices and receipts</span>
+                  <span class="file-drop-sub">PDF, JPG, PNG or TXT. Link one to each deduction line.</span>
+                  <input id="receipt-files" type="file" accept=".pdf,image/*,.txt,application/pdf,image/jpeg,image/png,text/plain" multiple>
+                </label>
+                <label class="file-drop" for="payments-file">
+                  <span class="file-drop-title">Rent and deposit payment CSV</span>
+                  <span class="file-drop-sub">Columns: date, type (deposit or rent), amount, method, reference.</span>
+                  <input id="payments-file" type="file" accept=".csv,.tsv,.txt,text/csv,text/plain">
+                </label>
+              </div>
+              <div class="evidence-block">
+                <div class="evidence-head"><h4>Photos</h4><span class="mono" id="photo-count">5 sample photos</span></div>
+                <div id="photo-list" class="evidence-list"></div>
+              </div>
+              <div class="evidence-block">
+                <div class="evidence-head"><h4>Receipts and invoices</h4><span class="mono" id="receipt-count">1 sample receipt</span></div>
+                <div id="receipt-list" class="evidence-list"></div>
+              </div>
+              <div class="evidence-block">
+                <div class="evidence-head"><h4>Payment records</h4><span class="mono" id="payment-count">2 sample rows</span></div>
+                <div id="payment-list" class="evidence-list"></div>
+              </div>
+              <p class="hint">Add rows manually: <button type="button" class="text-btn" id="btn-add-photo">add photo row</button> <button type="button" class="text-btn" id="btn-add-receipt">add receipt</button> <button type="button" class="text-btn" id="btn-add-payment">add payment</button></p>
+            </section>
+
+            <section class="panel" aria-labelledby="challenge-heading">
+              <h3 id="challenge-heading"><span class="step">4</span> Challenge each deduction line</h3>
+              <p class="hint">Set a category and choose accept or dispute for every line. The disputed total and evidence mapping update as you go.</p>
+              <div class="table-scroll">
+                <table class="deduction-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Deduction</th>
+                      <th scope="col">Amount</th>
+                      <th scope="col">Category</th>
+                      <th scope="col">Decision</th>
+                      <th scope="col">Evidence and flags</th>
+                    </tr>
+                  </thead>
+                  <tbody id="deduction-tbody"></tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+
+          <aside class="summary-column" aria-label="Packet summary">
+            <div class="summary-card" id="summary">
+              <div class="summary-top">
+                <p class="eyebrow">Live summary</p>
+                <h3>Your packet at a glance</h3>
+              </div>
+              <div class="summary-grid">
+                <div><span>Total deductions</span><strong class="num" id="sum-deductions">$1,375.00</strong></div>
+                <div class="summary-hot"><span>Disputed</span><strong class="num" id="sum-disputed">$1,075.00</strong></div>
+                <div><span>Accepted</span><strong class="num" id="sum-accepted">$300.00</strong></div>
+                <div><span>Lines missing proof</span><strong class="num" id="sum-missing-proof">2</strong></div>
+              </div>
+              <div class="deadline-box" id="deadline-box">
+                <span class="badge badge-alert" id="deadline-badge">Late by 4 days</span>
+                <p id="deadline-detail">Statement dated 25 days after move-out against a 21-day California deadline.</p>
+              </div>
+              <p class="penalty-note" id="penalty-note">Potential statutory penalty if bad faith: up to 2x the disputed amount ($2,150.00) under Cal. Civ. Code § 1950.5. Verify current law.</p>
+              <div class="review-box">
+                <div class="review-head"><h4>Review queue</h4><span class="mono" id="review-count">4 flags</span></div>
+                <ul id="review-list" class="review-list"></ul>
+              </div>
+              <div class="export-box">
+                <h4>Export the packet</h4>
+                <div class="export-actions">
+                  <button type="button" class="btn btn-primary" id="btn-preview-packet">Preview watermarked PDF</button>
+                  <button type="button" class="btn btn-go" id="btn-download-packet" data-pass="false">Download full packet (pass)</button>
+                  <button type="button" class="btn btn-quiet btn-small" id="btn-download-csv">Download reconciled CSV</button>
+                </div>
+                <p class="hint" id="export-status" aria-live="polite">The preview is free. The full packet and SHA-256 manifest unlock with the $39 pass.</p>
+              </div>
+              <div class="pass-box" id="pass-box">
+                <div class="pass-head">
+                  <h4>Unlock the Evidence Packet Pass</h4>
+                  <span class="badge" id="pass-status">Locked</span>
+                </div>
+                <p class="hint">Already paid? Paste the access code shown after checkout. It stays in this browser only.</p>
+                <div class="pass-form">
+                  <label class="sr-only" for="pass-input">Access code</label>
+                  <input id="pass-input" type="text" placeholder="DP-XXXX-XXXX-XXXX" autocomplete="off" spellcheck="false">
+                  <button type="button" class="btn btn-primary btn-small" id="btn-unlock">Unlock</button>
+                </div>
+                <p class="pass-msg" id="pass-message" role="status"></p>
+                <a class="btn btn-outline btn-small js-checkout" id="checkout-link" href="#pricing" data-checkout="primary">Get the $39 pass</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section alt" aria-labelledby="how-title">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">Three checks that turn a deduction sheet into an exhibit packet</h2>
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-index">01</span>
+            <h3>Check the statement timing</h3>
+            <p>Enter the move-out date, the statement date and your state. The tool compares the gap with the compiled return deadline and flags a late itemized statement.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-index">02</span>
+            <h3>Match each deduction to proof</h3>
+            <p>Drop your move-in and move-out photos and every invoice. Each deduction line is linked to the room photos and receipts the browser can match by name, date or amount, and lines without proof are flagged.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-index">03</span>
+            <h3>Export one indexed packet</h3>
+            <p>The PDF opens with the case summary, then an exhibit index (EX-001 and onward), the deduction-to-exhibit table, your photos, receipts, payment records and a SHA-256 manifest of the source files.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section" aria-labelledby="pricing-title">
+      <div class="wrap pricing-grid">
+        <div>
+          <p class="eyebrow">Pricing</p>
+          <h2 id="pricing-title">One hearing, one flat price</h2>
+          <p>Most people face a deposit dispute once per tenancy. Deposit Packet is a one-time purchase, not another monthly subscription to cancel later.</p>
+          <div class="price-points">
+            <div><strong class="num">$0</strong><span>Free local builder, sample case and watermarked PDF preview.</span></div>
+            <div><strong class="num">$39</strong><span>Evidence Packet Pass: full PDF packet, SHA-256 manifest and unlimited local packets for your own dispute on this browser. 60-day money-back guarantee.</span></div>
+          </div>
+          <p class="hint">No card is needed for the free builder. The pass is delivered through Stripe Checkout as a one-time charge of $39 in USD. Taxes may apply at checkout.</p>
+        </div>
+        <div class="plan-card">
+          <p class="eyebrow">Evidence Packet Pass</p>
+          <p class="plan-price num">$39 <span>one time</span></p>
+          <ul class="plan-list">
+            <li>Full exhibit-indexed PDF packet, no watermark and no exhibit cap</li>
+            <li>Chronological timeline, line-by-line deduction table and missing-proof appendix</li>
+            <li>SHA-256 manifest of the exact source files you loaded</li>
+            <li>Unlimited local packets for your own dispute on this browser</li>
+            <li>60-day money-back guarantee</li>
+          </ul>
+          <a class="btn btn-primary btn-block js-checkout" href="#" data-checkout="pricing">Get the $39 pass</a>
+          <p class="hint">After payment, Stripe shows the access code on its confirmation page. Paste it in the Unlock box above. Save that page or your receipt.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="comparison" class="section alt" aria-labelledby="compare-title">
+      <div class="wrap">
+        <p class="eyebrow">Comparison</p>
+        <h2 id="compare-title">How Deposit Packet compares with other deposit tools</h2>
+        <p>Prices checked against each vendor's public page on 2026-12-22. Plans and features change; verify with the vendor before buying.</p>
+        <div class="table-scroll">
+          <table class="compare-table">
+            <thead>
+              <tr><th scope="col">Tool</th><th scope="col">Public price</th><th scope="col">Main focus</th><th scope="col">What Deposit Packet adds</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>DepositHawk</td><td>$19 letter; $49 kit; $79 small-claims kit; free photo organizer</td><td>Demand letters, rights check and a photo binder</td><td>Ingests an existing deduction sheet plus photos, receipts and payment records, matches lines to proof and exports an exhibit-indexed packet</td></tr>
+              <tr><td>Deposit Demand</td><td>$9.99 single letter; $19/month unlimited</td><td>Demand letter generator</td><td>One-time $39 pass and a chronological evidence packet, not only a letter</td></tr>
+              <tr><td>MoveProofMe</td><td>$29 one-time per move</td><td>Move-in photo vault and reports</td><td>Starts from files you already have after move-out, including an existing landlord statement</td></tr>
+              <tr><td>Welcome Proof</td><td>$10.98 one-time</td><td>Move-in photo report and ZIP</td><td>Dispute packet with deduction challenge table and missing-proof review</td></tr>
+              <tr><td>MoveProof</td><td>Free; $4.99/month web; $9.99 one-time iOS</td><td>Inspection checklists and photos in the app</td><td>No account or cloud upload; browser-local packet built from your current files</td></tr>
+              <tr><td>DepositProof</td><td>Free for now</td><td>Cloud move-in and move-out photo storage for landlords</td><td>Tenant-side reconciliation and court exhibit packet with zero server upload</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section" aria-labelledby="privacy-title">
+      <div class="wrap two-col">
+        <div>
+          <p class="eyebrow">Privacy and integrity</p>
+          <h2 id="privacy-title">Your files never leave your browser</h2>
+          <p>Photos of the inside of your home, lease terms, bank records and medical receipts are sensitive. Deposit Packet parses them with the browser's own File API and Web Crypto. There is no upload endpoint, no account and no cloud copy.</p>
+          <ul class="check-list">
+            <li>Every exhibit keeps its original filename and a local SHA-256 hash.</li>
+            <li>Original files are never edited or moved.</li>
+            <li>Only anonymous event counts and an optional checklist email leave the page.</li>
+            <li>The output is a new compiled packet, not a legal filing and not legal advice.</li>
+          </ul>
+        </div>
+        <div class="reminder-box" id="reminder" aria-label="Optional email checklist">
+          <h3>Free move-out evidence checklist</h3>
+          <p>Download the 10-step CSV directly, or ask for a link by email.</p>
+          <p><a class="btn btn-small btn-outline" href="./data/move-out-evidence-checklist.csv" download>Download the checklist CSV</a></p>
+          <div id="reminder-widget-host"></div>
+          <script defer src="https://income.146-59-68-85.nip.io/api/public/capture/widget.js"
+            data-business="deposit-packet" data-magnet="deposit-packet-free-move-out-checklist"
+            data-headline="Email the move-out evidence checklist"
+            data-subtext="Get the 10-step checklist link by email. No file leaves your browser."
+            data-mode="inline" data-target="#reminder-widget-host" data-cta="Email the checklist"></script>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section alt" aria-labelledby="faq-title">
+      <div class="wrap faq-wrap">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-title">Deposit dispute questions answered</h2>
+        <details open>
+          <summary>How do I dispute security deposit deductions?</summary>
+          <p>Ask for the itemized statement and the receipt or invoice for every line, compare each charge against your move-in and move-out photos and payment records, and dispute specific lines in writing. Deposit Packet organizes those files into a chronological exhibit-indexed PDF packet with a missing-proof list and a line-by-line disputed total.</p>
+        </details>
+        <details>
+          <summary>Are my photos and bank records uploaded to a server?</summary>
+          <p>No. Every file is parsed inside your browser with the Web File API and Web Crypto. No lease, photo, receipt or payment record is sent to us. Only anonymous event counters and an optional email address for the free checklist reach a server.</p>
+        </details>
+        <details>
+          <summary>How long does a landlord have to return a security deposit?</summary>
+          <p>Return deadlines vary by state. The compiled reference in this tool ranges from 10 to 75 days depending on the state and whether deductions are claimed, with 21, 30 and 45 days the most common windows. Choose your state in the builder to see the deadline and statute we cite, then verify the current law before filing.</p>
+        </details>
+        <details>
+          <summary>What can I demand from a landlord for deposit deductions?</summary>
+          <p>Many states require an itemized statement and, for repairs or cleaning, invoices or receipts; some require photos or proof of the unit's condition. Deposit Packet flags deductions with no linked invoice, missing move-in photos and a statement sent after the state deadline, but it cannot decide whether a charge is legal in your case.</p>
+        </details>
+        <details>
+          <summary>Is Deposit Packet legal advice or a law firm?</summary>
+          <p>No. Deposit Packet is a self-help document formatting and evidence organization tool. It does not provide legal advice, does not create an attorney-client relationship and does not promise any outcome. For complex cases or fast-approaching deadlines, contact a tenant rights attorney or legal aid.</p>
+        </details>
+        <details>
+          <summary>What does the $39 Evidence Packet Pass include?</summary>
+          <p>The one-time $39 pass unlocks the full exhibit-indexed PDF packet, the SHA-256 source-file manifest and unlimited local packets for your own dispute on this browser. There is no subscription and the pass carries a 60-day money-back guarantee. A free watermarked preview is available before you pay.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="brand"><img src="./favicon.svg" alt="" width="24" height="24" aria-hidden="true"> Deposit Packet</p>
+        <p>Operated by HeldAndTold. Self-help document formatting tool only, not a law firm and not legal advice.</p>
+      </div>
+      <div>
+        <h3>Read</h3>
+        <ul>
+          <li><a href="./privacy.html">Privacy policy</a></li>
+          <li><a href="./terms.html">Terms and disclaimer</a></li>
+          <li><a href="./llms.txt">llms.txt</a></li>
+          <li><a href="./data/move-out-evidence-checklist.csv" download>Move-out checklist CSV</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Questions about a purchase or this tool: <a href="mailto:downloads@listingrail.com">downloads@listingrail.com</a></p>
+        <p>Operator: HeldAndTold, Sofia, Bulgaria. VAT or sales tax is calculated at Stripe Checkout when applicable.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./engine.js"></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
